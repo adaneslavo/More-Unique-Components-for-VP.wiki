@@ -1,6 +1,6 @@
-    Underlined content is not ready yet,
-    For UUs **only new** things are specified. Rest is inherited from units they substitute,
-    For UBs, UWs and UIs **everything** is specified (new or modified part are written in bold) except (if it is the same):
+Underlined content is not ready yet,
+For UUs **only new** things are specified. Rest is inherited from units they substitute,
+For UBs, UWs and UIs **everything** is specified (new or modified part are written in bold) except (if it is the same):
 * technology,
 * production cost
 * maintenance cost,
@@ -10,18 +10,18 @@
 America:
 UM -  Monitor (replaces Ironclad):
 
-    56 :c5strength: CS
-    "Cover I"
-    "Monitor" (+5 :c5strength: CP to adjacent Cities)
-    "Steam Power" (Double :c5moves: Movement on Coast)
+* 56 :c5strength: CS
+* "Cover I"
+* "Monitor" (+5 :c5strength: CP to adjacent Cities)
+* "Steam Power" (Double :c5moves: Movement on Coast)
 
 UB - Ranch (replaces Stable):
 
-    +2 :c5food: Food, +2 :c5production: Production and +2 :c5gold: Gold to Horse, Cattle, Sheep and Bison Resource
-    +33% :c5production: Production toward Mounted Units
-    +10% :c5war: Military Supply Cap
-    +25% Border Growth Rate
-    10 :c5food: Food and 10 :c5culture: Culture on Border Growth (natural or through tile purchase)
+* +2 :c5food: Food, +2 :c5production: Production and +2 :c5gold: Gold to Horse, Cattle, Sheep and Bison Resource
+* +33% :c5production: Production toward Mounted Units
+* +10% :c5war: Military Supply Cap
+* +25% Border Growth Rate
+* 10 :c5food: Food and 10 :c5culture: Culture on Border Growth (natural or through tile purchase)
 
 Arabia:
 UM -  Hashemite Raider (replaces Light Tank):
