@@ -1,106 +1,100 @@
-* For UUs **only new** things are specified. Rest is inherited from units they substitute,
-* For UBs, UWs and UIs **everything** is specified (new or modified part are written in bold) except (if it is the same):
+* For UUs only new things are specified. Rest is inherited from units they substitute,
+* For UBs, UWs and UIs everything is specified (**new or modified part are written in bold**) except (if it is the same):
   + technology,
   + production cost
   + maintenance cost,
   + required building class,
   + required feature.
 
-America:
-UM -  Monitor (replaces Ironclad):
+
+# _**America:**_
+## **UM -  Monitor (replaces Ironclad):**
 * 56 :c5strength: CS
 * "Cover I"
 * "Monitor" (+5 :c5strength: CP to adjacent Cities)
 * "Steam Power" (Double :c5moves: Movement on Coast)
 
-UB - Ranch (replaces Stable):
-* +2 :c5food: Food, +2 :c5production: Production and +2 :c5gold: Gold to Horse, Cattle, Sheep and Bison Resource
+## UB - Ranch (replaces Stable):
+* **+2 :c5food: Food**, +2 :c5production: Production **and +2 :c5gold: Gold** to Horse, Cattle, Sheep **and Bison** Resource
 * +33% :c5production: Production toward Mounted Units
 * +10% :c5war: Military Supply Cap
-* +25% Border Growth Rate
-* 10 :c5food: Food and 10 :c5culture: Culture on Border Growth (natural or through tile purchase)
-
-Arabia:
-UM -  Hashemite Raider (replaces Light Tank):
-
-    does not require Aluminum
-    is a Mounted Unit instead of Mechanized
-    55 :c5strength: CS
-    72 :c5rangedstrength: RCS
-    "Garland Mine" (No :c5moves: Movement Points used on Pillage. 10 Damage to adjacent Enemy Units on Pillage)
-    "Desert Raider" (Double :c5moves: Movement and +25% :c5strength: CS on Desert)
-
-UB - Madrasa (replaces University):
-
-    +2 :c5faith:Faith and +3 :c5science: Science
-    +1 :c5science: Science to Jungle
-    +15% :c5greatperson: Great Person Points
-    1 :c5science: Scientist Specialist Slot
-    -20% :c5science: Illiteracy
-    20 :c5science: Science on :c5faith: Faith Purchase (100 :c5science: on Great Person :c5faith: Faith Purchase)
-    25% of the :c5science: Science Output of the City as an instant boost to your current Research on :c5citizen: Citizen Birth
+* **+25% Border Growth Rate**
+* **10 :c5food: Food and 10 :c5culture: Culture on Border Growth (natural or through tile purchase)**
 
 
-Assyria:
-UM -  Iron Chariot (replaces Horseman):
+# _**Arabia:**_
+## UM -  Hashemite Raider (replaces Light Tank):
+* does not require Aluminum
+* is a Mounted Unit instead of Mechanized
+* 55 :c5strength: CS
+* 72 :c5rangedstrength: RCS
+* "Garland Mine" (No :c5moves: Movement Points used on Pillage. 10 Damage to adjacent Enemy Units on Pillage)
+* "Desert Raider" (Double :c5moves: Movement and +25% :c5strength: CS on Desert)
 
-    does not require Horses
-    13 :c5strength: CS
-    "Hard and Fast" (+2 :c5strength: Combat Power if Player has more Horses or Iron than Iron Chariot Units. Bonuses can stack)
-    "Fury of Nergal" (+7% :c5strength: CS for each adjacent Enemy Military Unit)
-    "Rough Terrain Penalty"
-
-UB - Lamassu Gate (replaces Walls):
-
-    +1 :c5culture: Culture
-    +15 :c5strength: City Defense
-    +75 City HP
-    +20% :c5war: Military Supply Cap from :c5citizen: Population
-    1 :c5culture: Writer Specialist Slot
-    1 :greatwork: Great Work of Writing Slot
-
-
-Austria:
-UM - Landwehr (replaces Fusilier):
-
-    38 :c5strength: CS
-    "Imperial Vigilance" (+25% :c5strength: CS in owned, Friendly or Ally City-State Territory)
-    "Regimentsmarsch" (+1 :c5culture: Culture per turn on Garrison or if unit is standing in Fort or Citadel)
-
-UB - Standschützen (replaces Arsenal):
-
-    750 :c5production: Production Cost
-    +3 :c5production: Production and +3 :c5culture: Culture
-    +1 :c5production: Production and +1 :c5culture: Culture from each allied CS
-    +15% :c5production: Production towards Land Military Units and +30% to Gunpowder Units
-    +25 :c5strength: City Defense
-    +200 City HP
-    +5% :c5war: Military Supply Cap from :c5citizen: Population
-    +15 XP to Gunpowder Units on Training
+## UB - Madrasa (replaces University):
+* **+2 :c5faith:Faith and** +3 :c5science: Science
+* +1 :c5science: Science to Jungle
+* **+15% :c5greatperson: Great Person Points**
+* 1 :c5science: Scientist Specialist Slot
+* -20% :c5science: Illiteracy
+* **20 :c5science: Science on :c5faith: Faith Purchase (100 :c5science: on Great Person :c5faith: Faith Purchase)**
+* 25% of the :c5science: Science Output of the City as an instant boost to your current Research on :c5citizen: Citizen Birth
 
 
-Aztecs:
-UM - Eagle (replaces Swordsman):
+# _**Assyria:**_
+## UM -  Iron Chariot (replaces Horseman):
+* does not require Horses
+* 13 :c5strength: CS
+* "Hard and Fast" (+2 :c5strength: Combat Power if Player has more Horses or Iron than Iron Chariot Units. Bonuses can stack)
+* "Fury of Nergal" (+7% :c5strength: CS for each adjacent Enemy Military Unit)
+* "Rough Terrain Penalty"
 
-    does not require Iron
-    16 :c5strength: CS
-    "Sentry"
-    "Captives of War" (50% chance of spawning a Worker on Kill (without debuff)
+## UB - Lamassu Gate (replaces Walls):
+* **+1 :c5culture: Culture**
+* +15 :c5strength: City Defense
+* +75 City HP
+* +**20**% :c5war: Military Supply Cap from :c5citizen: Population
+* **1 :c5culture: Writer Specialist Slot**
+* **1 :greatwork: Great Work of Writing Slot**
 
-UW - Huey Teocalli (replaces Grand Temple)
 
-    does not require Temple
-    grants a free Temple on :c5production: Construction
-    starts a :c5goldenage: Golden Age on on :c5production: Construction
-    +6 :c5faith: Faith
-    +2 :c5faith: Faith and +2 :c5culture: Culture to all Temples, +2 :c5food: Food to all Floating Gardens, +2 :c5culture: Culture to all Barracks
-    1 :greatwork: Great Work of Music Slot
-    -25% :c5faith: Religious Unrest
-    receive permanent +3 :c5faith: Faith and +3 :c5food: Food, and +3 XP to units trained in the City (stacks 10 times) on :c5goldenage: Golden Age Start
+_**# Austria:**_
+## **UM - Landwehr (replaces Fusilier):**
+* 38 :c5strength: CS
+* "Imperial Vigilance" (+25% :c5strength: CS in owned, Friendly or Ally City-State Territory)
+* "Regimentsmarsch" (+1 :c5culture: Culture per turn on Garrison or if unit is standing in Fort or Citadel)
 
-UA change:
+**## UB - Standschützen (replaces Arsenal):**
+* **750** :c5production: Production Cost
+* +3 :c5production: Production and +3 :c5culture: Culture
+* **+1 :c5production: Production and +1 :c5culture: Culture from each allied CS**
+* +**15**% :c5production: Production towards Land Military Units **and +30% to Gunpowder Units**
+* +**25** :c5strength: City Defense
+* +**200** City HP
+* +5% :c5war: Military Supply Cap from :c5citizen: Population
+* **+15 XP to Gunpowder Units on Training**
 
-    added dummy promotion to all Aztec units: "Human Sacrifice" ( :c5gold: Gold and :c5faith: Faith gain on Kill)
+
+_**# Aztecs:**_
+**## UM - Eagle (replaces Swordsman):**
+* does not require Iron
+* 16 :c5strength: CS
+* "Sentry"
+* "Captives of War" (50% chance of spawning a Worker on Kill (without debuff)
+
+## **UW - Huey Teocalli (replaces Grand Temple)**
+* **does not require Temple**
+* **grants a free Temple on :c5production: Construction**
+* starts a :c5goldenage: Golden Age on on :c5production: Construction
+* +6 :c5faith: Faith
+* +2 :c5faith: Faith and +2 :c5culture: Culture to all Temples**, +2 :c5food: Food to all Floating Gardens, +2 :c5culture: Culture to all Barracks**
+* 1 :greatwork: Great Work of Music Slot
+* -25% :c5faith: Religious Unrest
+* **receive permanent +3 :c5faith: Faith and +3 :c5food: Food, and +3 XP to units trained in the City (stacks 10 times) on :c5goldenage: Golden Age Start**
+
+**## UA change:**
+* added dummy promotion to all Aztec units: "Human Sacrifice" ( :c5gold: Gold and :c5faith: Faith gain on Kill)
+
 
 Babylon:
 UM - Sabum Kibitum (replaces Spearman):
