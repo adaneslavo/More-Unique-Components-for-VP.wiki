@@ -1,21 +1,19 @@
 * For UUs **only new** things are specified. Rest is inherited from units they substitute,
 * For UBs, UWs and UIs **everything** is specified (new or modified part are written in bold) except (if it is the same):
-** technology,
-** production cost
-** maintenance cost,
-** required building class,
-** required feature.
+  + technology,
+  + production cost
+  + maintenance cost,
+  + required building class,
+  + required feature.
 
 America:
 UM -  Monitor (replaces Ironclad):
-
 * 56 :c5strength: CS
 * "Cover I"
 * "Monitor" (+5 :c5strength: CP to adjacent Cities)
 * "Steam Power" (Double :c5moves: Movement on Coast)
 
 UB - Ranch (replaces Stable):
-
 * +2 :c5food: Food, +2 :c5production: Production and +2 :c5gold: Gold to Horse, Cattle, Sheep and Bison Resource
 * +33% :c5production: Production toward Mounted Units
 * +10% :c5war: Military Supply Cap
@@ -1078,3 +1076,8 @@ UB - Iziko (replaces Amphitheater)
     +1 :c5culture: Culture and +1 :c5gold: Gold to Dyes and Silk, +2 :c5culture: Culture to Lapis Lazuli
     +1 :c5gold: Gold to all Writers' Guilds
     33% :c5greatperson: Great Writer Points
+***
+
+***
+
+***
