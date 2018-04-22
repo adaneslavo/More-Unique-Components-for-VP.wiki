@@ -7,9 +7,6 @@
 *         required building class,
 *         required feature.
 
-[SPOILER="America, Arabia, Assyria, Austria, Aztecs"]
-[ATTACH=full]488616[/ATTACH]
-
 America:
 UM -  Monitor (replaces Ironclad):
 
@@ -107,9 +104,6 @@ UW - Huey Teocalli (replaces Grand Temple)
 UA change:
 
     added dummy promotion to all Aztec units: "Human Sacrifice" ( :c5gold: Gold and :c5faith: Faith gain on Kill)
-
-[/SPOILER][SPOILER="Babylon, Brazil, Byzantium, Carthage, Celts"]
-[ATTACH=full]488650[/ATTACH]
 
 Babylon:
 UM - Sabum Kibitum (replaces Spearman):
@@ -235,9 +229,6 @@ UA change:
 Known Bug:
 
     if you have pillaged Oppidum and decide to destroy it you will lost bonus from it second time (first: from being pillaged, second: from destroying).
-
-[/SPOILER][SPOILER="China, Denmark, Egypt, England, Ethiopia"]
-[ATTACH=full]488651[/ATTACH]
 
 China:
 UM - Xiafan Guanjun (replaces Frigate)
