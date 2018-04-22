@@ -82,7 +82,7 @@ _**# Austria:**_
 * "Sentry"
 * "Captives of War" (50% chance of spawning a Worker on Kill (without debuff)
 
-## **UW - Huey Teocalli (replaces Grand Temple)**
+## **UW - Huey Teocalli (replaces Grand Temple):**
 * **does not require Temple**
 * **grants a free Temple on :c5production: Construction**
 * starts a :c5goldenage: Golden Age on on :c5production: Construction
