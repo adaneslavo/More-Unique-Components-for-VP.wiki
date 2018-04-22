@@ -58,7 +58,7 @@
 * **1 :greatwork: Great Work of Writing Slot**
 
 
-_**# Austria:**_
+# _**Austria:**_
 ## **UM - Landwehr (replaces Fusilier):**
 * 38 :c5strength: CS
 * "Imperial Vigilance" (+25% :c5strength: CS in owned, Friendly or Ally City-State Territory)
