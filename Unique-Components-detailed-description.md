@@ -64,7 +64,7 @@ _**# Austria:**_
 * "Imperial Vigilance" (+25% :c5strength: CS in owned, Friendly or Ally City-State Territory)
 * "Regimentsmarsch" (+1 :c5culture: Culture per turn on Garrison or if unit is standing in Fort or Citadel)
 
-**## UB - Standschützen (replaces Arsenal):**
+## **UB - Standschützen (replaces Arsenal):**
 * **750** :c5production: Production Cost
 * +3 :c5production: Production and +3 :c5culture: Culture
 * **+1 :c5production: Production and +1 :c5culture: Culture from each allied CS**
@@ -75,8 +75,8 @@ _**# Austria:**_
 * **+15 XP to Gunpowder Units on Training**
 
 
-_**# Aztecs:**_
-**## UM - Eagle (replaces Swordsman):**
+# _**Aztecs:**_
+## **UM - Eagle (replaces Swordsman):**
 * does not require Iron
 * 16 :c5strength: CS
 * "Sentry"
@@ -92,7 +92,7 @@ _**# Aztecs:**_
 * -25% :c5faith: Religious Unrest
 * **receive permanent +3 :c5faith: Faith and +3 :c5food: Food, and +3 XP to units trained in the City (stacks 10 times) on :c5goldenage: Golden Age Start**
 
-**## UA change:**
+## **UA change:**
 * added dummy promotion to all Aztec units: "Human Sacrifice" ( :c5gold: Gold and :c5faith: Faith gain on Kill)
 
 
