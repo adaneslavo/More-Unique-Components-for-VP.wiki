@@ -351,9 +351,6 @@ UI - Monolithic church (Worker Improvement):
     +1 :c5faith: Faith for every Medieval Era policy tree completed on Empire
     +1 :c5science: Science and +1 :c5production: Production for every Industrial Era policy tree completed on Empire. +2 :c5gold: Gold after adopting Ideology
 
-[/SPOILER][SPOILER="France, Germany, Greece, Huns, Inca"]
-[ATTACH=full]489862[/ATTACH]
-
 France:
 UM - SPAD S.VII (replaces Triplane):
 
@@ -464,9 +461,6 @@ UB - Intihuatana (replaces Observatory):
 UA change:
 
     :c5food: Food to Mountains changed to :c5gold: Gold
-
-[/SPOILER][SPOILER="India, Indonesia, Iroquiois, Japan, Korea"]
-[ATTACH=full]489870[/ATTACH]
 
 India:
 UM - Dhanurgraha (replaces Archer):
@@ -605,9 +599,6 @@ UB - Chaebol (replaces Stock Exchange):
     cost of :c5gold: Gold Purchasing reduced by 10%
     1 :c5gold: Merchant Specialist
 
-[/SPOILER][SPOILER="Maya, Mongolia, Morocco, Netherlands, Ottomans"]
-[ATTACH=full]489871[/ATTACH]
-
 Maya:
 UM - Holkan (replaces Pathfinder):
 
@@ -736,9 +727,6 @@ UA change:
         deleted Hills
         added Coast
 
-[/SPOILER][SPOILER="Persia, Poland, Polynesia, Portugal, Rome"]
-[ATTACH=full]491063[/ATTACH]
-
 Persia:
 UM - Qizilbash (replaces Lancer):
 
@@ -863,9 +851,6 @@ UR - Figs:
 B - Grocer/UB - Autrian Coffee House change:
 
     +1 :c5food: Food, +1 :c5production: Production and +1 :c5gold: Gold to Figs
-
-[/SPOILER][SPOILER="Russia, Shoshone, Siam, Songhain, Spain"]
-[ATTACH=full]491064[/ATTACH]
 
 Russia:
 UM - Licorne (replaces Field Gun):
@@ -1010,9 +995,6 @@ UA change:
 
     changed "Leader_Flavor" value for "Tile Improvements" to 7
 
-
-[/SPOILER][SPOILER="Sweden, Venice, Zulu"]
-[ATTACH=full]491065[/ATTACH]
 
 Sweden:
 UM - Hakkapeliitta (replaces Lancer):
