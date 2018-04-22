@@ -1,11 +1,11 @@
     Underlined content is not ready yet,
     For UUs **only new** things are specified. Rest is inherited from units they substitute,
     For UBs, UWs and UIs **everything** is specified (new or modified part are written in bold) except (if it is the same):
-*technology,
-*production cost
-*maintenance cost,
-*required building class,
-*required feature.
+* technology,
+* production cost
+* maintenance cost,
+* required building class,
+* required feature.
 
 America:
 UM -  Monitor (replaces Ironclad):
